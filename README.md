@@ -1,5 +1,11 @@
 # 💫 About Me:
-I am currently a fresher.<br>I am currently learning full stack development and machine learning
+I am a motivated Computer Science fresher with a strong interest in Full-Stack Development and Machine Learning.<br>
+I enjoy building real-world projects, learning modern technologies, and continuously improving my problem-solving skills.<br>
+Currently, I am focused on:<br>
+Developing scalable web applications using modern frontend and backend frameworks<br>
+Exploring machine learning and deep learning, with hands-on experience in model building and data analysis<br>
+Strengthening my understanding of DSA, system fundamentals, and software engineering best practices<br>
+I am actively seeking opportunities where I can learn, contribute, and grow as a developer while working on impactful projects.<br>
 
 
 ## 🌐 Socials:
