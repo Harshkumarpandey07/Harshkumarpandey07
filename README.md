@@ -1,4 +1,6 @@
 # 💫 About Me:
+Building skills. Writing code. Learning every day.<br>
+
 I am a motivated Computer Science fresher with a strong interest in Full-Stack Development and Machine Learning.<br>
 I enjoy building real-world projects, learning modern technologies, and continuously improving my problem-solving skills.<br>
 Currently, I am focused on:<br>
@@ -22,7 +24,16 @@ I am actively seeking opportunities where I can learn, contribute, and grow as a
 [![](https://visitcount.itsvg.in/api?id=Harshkumarpandey07&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+I’m Harsh Kumar Pandey, a Computer Science fresher passionate about software development and AI.
+I enjoy turning ideas into working solutions and continuously sharpening my technical foundation.
 
+💻 Interested in Full-Stack Development & Machine Learning
+
+📚 Currently improving DSA, backend systems, and ML fundamentals
+
+🎯 Open to internships, entry-level roles, and collaborative projects
+
+Let’s build something meaningful 🚀
 <!--
 **Harshkumarpandey07/Harshkumarpandey07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
